@@ -1,0 +1,13 @@
+Experiment established at SFREC 11/3/21 - 11/7/21 in the climate manipulation experiment (16 blocks, 8 50% rainfall reduction and 8 controls). The main project is eight 1m x 0.5m plots per block, aligned length-wise along the southeast long side of the block (on the right side when looking uphill). Plot 1 is at the downhill (southwest) corner and plots go uphill to plot 8. After that plot 9 and 10 are used for the overlap competition experiment (Stipa background with mixed species focal species). Plots are marked in two corners, with pink markers on the outside of the block and blue markers on the plot side connected to the interior of the block. 
+
+All focal SP phytometers are from the medium size transplants (~1" diameter x 10" depth) and are located in the middle of every plot, except for the low-density SP plots which had a large transplant in their middle. For those the phytometers are to the side of the large transplant and marked with a blue marker. 
+
+Specific field notes
+
+Block 2 has a rock so two plot spaces were skipped. Also two plots were switched by accident. Final plot order is: 1. A low [rock, rock] 2. Ss high 3. control 4. control 5. SP high 6. A high 7. SP low 8. Ss low. [Nat's plots] 9. SP + forbs 10. SP + forbs
+Note that the datasheet has NOT yet been updated with the switched plots. 
+
+Block 10 has two switched plots, plots 6 and 8 (A low and A high. Note that the datasheet has NOT yet been updated with the switched plots. 
+
+Rodent damage observed in blocks 2 (including phytometer in plot 6), 14, and 16 (including phytometer in plot 3). There was also rodent damage in block 9 on the first day after planting, but we replaced the damaged plants with extras. 
+
