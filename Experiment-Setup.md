@@ -2,12 +2,13 @@ Experiment established at SFREC 11/3/21 - 11/7/21 in the climate manipulation ex
 
 All focal SP phytometers are from the medium size transplants (~1" diameter x 10" depth) and are located in the middle of every plot, except for the low-density SP plots which had a large transplant in their middle. For those the phytometers are to the side of the large transplant and marked with a blue marker. 
 
-Specific field notes
+**Specific field notes**
 
 Block 2 has a rock so two plot spaces were skipped. Also two plots were switched by accident. Final plot order is: 1. A low [rock, rock] 2. Ss high 3. control 4. control 5. SP high 6. A high 7. SP low 8. Ss low. [Nat's plots] 9. SP + forbs 10. SP + forbs
 Note that the datasheet has NOT yet been updated with the switched plots. 
 
 Block 10 has two switched plots, plots 6 and 8 (A low and A high. Note that the datasheet has NOT yet been updated with the switched plots. 
 
-Rodent damage observed in blocks 2 (including phytometer in plot 6), 14, and 16 (including phytometer in plot 3). There was also rodent damage in block 9 on the first day after planting, but we replaced the damaged plants with extras. 
+Rodent damage observed in blocks 2 (including phytometer in plot 6), 6 (including phytometers), 11 (including phytometers), 14, and 16 (including phytometer in plot 3). There was also rodent damage in block 9 on the first day after planting, but we replaced the damaged plants with extras. 
 
+I made one mistake in seeding block 13, seeding both AV full and SS half in the AV full plot. I picked out all the SS seed I could see by hand, and only put a half-weight of focal phytometers into that plot for dropped seeds I missed. 
