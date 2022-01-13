@@ -5,9 +5,9 @@ All focal SP phytometers are from the medium size transplants (~1" diameter x 10
 **Specific field notes**
 
 Block 2 has a rock so two plot spaces were skipped. Also two plots were switched by accident. Final plot order is: 1. A low [rock, rock] 2. Ss high 3. control 4. control 5. SP high 6. A high 7. SP low 8. Ss low. [Nat's plots] 9. SP + forbs 10. SP + forbs
-Note that the datasheet has NOT yet been updated with the switched plots. 
+The layout datasheet is updated with the switched plots.
 
-Block 10 has two switched plots, plots 6 and 8 (A low and A high. Note that the datasheet has NOT yet been updated with the switched plots. 
+Block 10 has two switched plots, plots 6 and 8 (A low and A high). The layout datasheet is updated with the switched plots.
 
 Rodent damage observed in blocks 2 (including phytometer in plot 6), 6 (including phytometers), 11 (including phytometers), 14, and 16 (including phytometer in plot 3). There was also rodent damage in block 9 on the first day after planting, but we replaced the damaged plants with extras. 
 
