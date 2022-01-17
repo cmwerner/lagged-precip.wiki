@@ -4,9 +4,9 @@ Seeding densities are 16 g/m2 for the high density background, 8 g/m2 for the lo
 
 All focal SP phytometers are from the medium size transplants (~1" diameter x 10" depth) and are located in the middle of every plot, except for the low-density SP plots which had a large transplant in their middle. For those the phytometers are to the side of the large transplant and marked with a blue marker. 
 
-![](IMG_4631.jpg)
-![](SFREC-layout-full-notes.jpg)
-![](SFREC-layout-half-notes.jpg)
+![](https://github.com/cmwerner/lagged-precip/blob/main/IMG_4631.jpg)
+![](https://github.com/cmwerner/lagged-precip/blob/3703e0be67cb7ee3cf9394be7120ac14104b22b3/SFREC-layout-full-notes.jpg)
+![](https://github.com/cmwerner/lagged-precip/blob/3703e0be67cb7ee3cf9394be7120ac14104b22b3/SFREC-layout-half-notes.jpg)
 
 **Specific field notes**
 
