@@ -8,9 +8,13 @@ All focal SP phytometers are from the medium size transplants (~1" diameter x 10
 ![](https://github.com/cmwerner/lagged-precip/blob/main/IMG_4631.jpg)
 ![](https://github.com/cmwerner/lagged-precip/blob/3703e0be67cb7ee3cf9394be7120ac14104b22b3/SFREC-layout-full-notes.jpg)
 ![](https://github.com/cmwerner/lagged-precip/blob/3703e0be67cb7ee3cf9394be7120ac14104b22b3/SFREC-layout-half-notes.jpg)
+![](https://github.com/cmwerner/lagged-precip/blob/main/IMG_1864.jpg)
 
 ## Rodent exclusion shelters
 Transplants experienced a lot of herbivory from rodents (probably gophers and or rabbits) in the first month of establishment. Added chain link rodent exclusion fence over the plots in early December which will hopefully reduce the amount of rodent herbivory
+
+![](https://github.com/cmwerner/lagged-precip/blob/main/imagejpeg_0%202.jpg)
+![](https://github.com/cmwerner/lagged-precip/blob/main/imagejpeg_0.jpg)
 
 ## Specific field notes
 
