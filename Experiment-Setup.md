@@ -4,6 +4,8 @@ Seeding densities are 16 g/m2 for the high density background, 8 g/m2 for the lo
 
 All focal SP phytometers are from the medium size transplants (~1" diameter x 10" depth) and are located in the middle of every plot, except for the low-density SP plots which had a large transplant in their middle. For those the phytometers are to the side of the large transplant and marked with a blue marker. 
 
+[[IMG_4631.jpg]]
+
 **Specific field notes**
 
 Block 2 has a rock so two plot spaces were skipped. Also two plots were switched by accident. Final plot order is: 1. A low [rock, rock] 2. Ss high 3. control 4. control 5. SP high 6. A high 7. SP low 8. Ss low. [Nat's plots] 9. SP + forbs 10. SP + forbs
