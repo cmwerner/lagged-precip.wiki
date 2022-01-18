@@ -10,6 +10,9 @@ All focal SP phytometers are from the medium size transplants (~1" diameter x 10
 ![](https://github.com/cmwerner/lagged-precip/blob/3703e0be67cb7ee3cf9394be7120ac14104b22b3/SFREC-layout-half-notes.jpg)
 ![](https://github.com/cmwerner/lagged-precip/blob/main/IMG_1864.jpg)
 
+## Watering for germination and rainout shelter deployment
+The experiment was watered twice to promote establishment of seeds and transplants, once on November 20th and a second time in late Nov to early Dec (still need to check on this second date). Rainout shelters were deployed starting Dec 15th for each substantial rainfall.
+
 ## Rodent exclusion shelters
 Transplants experienced a lot of herbivory from rodents (probably gophers and or rabbits) in the first month of establishment. Added chain link rodent exclusion fence over the plots in early December which will hopefully reduce the amount of rodent herbivory
 
