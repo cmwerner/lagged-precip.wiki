@@ -8,6 +8,8 @@ Most of the soil sensors seemed to be working correctly, although they aren't re
 
 Two soil sensors were not recording correctly: M-C-12 port 5 had come out of the ground, and M-C-6 port 1 had disconnected slightly from the logger. I replaced both of them and they seem to be working now. 
 
+**Soil sensor data was also collected Feb 23, 2022 by Nikolai and the dates had been reset by my collection. I have combined these files together and fixed the dates**
+
 ## Thoughts for spring fieldwork
 May want to mark the stipa phytometers in all the plots so we don't get them mixed up next year? With stakes + chasers or smaller markers?
 
