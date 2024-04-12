@@ -1,0 +1,2 @@
+Weeded erodium and other forb weeds, weeded grasses that were obviously non-focal species (esp. medusahead)
+Sampled emergence of avena and stipa seedlings in both sections of the plot (seeded 2/3 and unseeded 1/3) in 20cm x 20cm subplots on each side. 
