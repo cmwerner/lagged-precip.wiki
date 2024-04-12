@@ -1,6 +1,6 @@
 We collected fecundity data on both Stipa and Avena 2023-04-29 to 2023-05-01
 
-Counted tillers on every Stipa transplant in all plots, separately noting photometers, big plants (from the gallon transplants when originally planted), and all other background plants (ones from the medium and small transplants no longer distinguishable or clearly marked). Measured diameter for every transplant as well. For blocks 1 - 8, counted seeds/tiller on one randomly selected tiller per photometer and per big plant. 
+Counted tillers on every Stipa transplant in all plots, separately noting phytometers, big plants (from the gallon transplants when originally planted), and all other background plants (ones from the medium and small transplants no longer distinguishable or clearly marked). Measured diameter for every transplant as well. For blocks 1 - 8, counted seeds/tiller on one randomly selected tiller per phytometer and per big plant. 
 
 In plots with fertile stipa seedlings (from the first year's seeding) we counted how many plants total were fertile, and how many tillers total were present on those plants. We did not otherwise survey for seedling survival of either year one or year two seeded stipa. Next year will probably want to mark stipa seed specifically (ex with toothpicks), and possibly for Avena as well 
 
